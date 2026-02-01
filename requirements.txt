@@ -1,0 +1,11 @@
+streamlit
+snowflake-ml-python
+snowflake-snowpark-python>=1.18.0,<2.0
+trulens-core
+trulens-connectors-snowflake>=2.5.0
+pandas>=1.5.0
+numpy>=1.21.0
+langchain-core>=0.3.0
+langchain-snowflake>=0.1.0
+snowflake-snowpark-python>=1.18.0,<2.0
+streamlit>=1.53.0.
